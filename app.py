@@ -8,7 +8,7 @@ from handlers import admin_add_product_handler
 from handlers import user_handler
 from handlers import order_handler
 
-
+print('aaaaaa')
 
 
 async def main() -> None:
